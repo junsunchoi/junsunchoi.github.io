@@ -22,6 +22,7 @@ Blog posts are written in Markdown (`.md`) and rendered in-browser using the `ze
 
 1. Create `blog/posts/new-slug.html` (copy an existing post and edit the embedded markdown)
 2. Add an entry at the TOP of the array in `assets/js/posts.js` — `slug` must match the filename. This single edit drives both the featured card on the homepage and the blog listing.
+3. Delete the `<meta name="robots" content="noindex">` line inherited from `template.html`, and once the post is published (not `comingSoon`), add its URL to `sitemap.xml` so Google finds it.
 
 ## Figures with captions in blog posts
 
