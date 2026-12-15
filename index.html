@@ -5,6 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Junsun Choi — UC Berkeley EECS</title>
   <meta name="description" content="Junsun Choi is a PhD candidate at UC Berkeley EECS studying hyperscale systems, computer architecture, and datacenter networks.">
+  <link rel="canonical" href="https://junsunchoi.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Junsun Choi — UC Berkeley EECS">
+  <meta property="og:description" content="Junsun Choi is a PhD candidate at UC Berkeley EECS studying hyperscale systems, computer architecture, and datacenter networks.">
+  <meta property="og:url" content="https://junsunchoi.github.io/">
+  <meta property="og:image" content="https://junsunchoi.github.io/assets/images/profile.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Junsun Choi",
+    "url": "https://junsunchoi.github.io/",
+    "image": "https://junsunchoi.github.io/assets/images/profile.jpg",
+    "jobTitle": "PhD Candidate",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of California, Berkeley",
+      "department": "Electrical Engineering and Computer Sciences"
+    },
+    "knowsAbout": ["Hyperscale systems", "Computer architecture", "Datacenter networks"],
+    "sameAs": ["https://www.linkedin.com/in/junsun-choi-39761420b/"]
+  }
+  </script>
   <link rel="stylesheet" href="assets/css/style.css">
 
 </head>
@@ -17,7 +40,9 @@
       <a href="index.html" class="nav-link active" aria-current="page">Home</a>
       <a href="#projects" class="nav-link">Research</a>
       <a href="#publications" class="nav-link">Publications</a>
+      <!-- Blog hidden for now; uncomment to restore.
       <a href="blog/index.html" class="nav-link">Blog</a>
+      -->
       <a href="assets/cv.pdf" class="nav-link">CV ↗</a>
     </div>
   </nav>
@@ -68,7 +93,8 @@
           Before joining Berkeley, I received my B.S. in Electrical and Computer Engineering from Seoul National University.
         </p>
 
-        <!-- Research highlight (populated from assets/js/posts.js) -->
+        <!-- Featured post hidden for now; uncomment this block and the posts.js scripts at the end of <body> to restore.
+             Research highlight (populated from assets/js/posts.js)
         <section class="featured-post">
           <h2>Featured Post</h2>
           <a href="#" class="featured-card" id="featured-card">
@@ -82,6 +108,7 @@
             </span>
           </a>
         </section>
+        -->
       </div>
     </div>
 
@@ -210,10 +237,9 @@
     <section class="publications" id="publications">
       <h2>Publications</h2>
       <p>
-        <strong id="paper-rpc">Remote Procedure Call Accelerator Scheduling for
-          Hyperscale Workloads</strong> <br>
-
-        <em>arXiv Preprint, 2026 (forthcoming)</em>
+        <strong id="paper-rpc">Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads</strong> <a class="publication-link" href="https://arxiv.org/abs/2612.20499">(link)</a><br>
+        Abraham Gonzalez*, <u>Junsun Choi</u>*, Sagar Karandikar, Jichuan Chang, Yakun Sophia Shao, Parthasarathy Ranganathan, Borivoje Nikolić, and Krste Asanović<br>
+        <em>arXiv Preprint, 2026</em> · * Equal contribution
       </p>
       <p>
         <strong id="paper-topology">Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving</strong> <a class="publication-link" href="https://arxiv.org/abs/2605.00254">(link)</a><br>
@@ -243,6 +269,7 @@
       <span>© 2026 Junsun Choi</span>
     </div>
   </footer>
+  <!-- Featured post scripts hidden for now; uncomment together with the featured-post section to restore.
   <script src="assets/js/posts.js"></script>
   <script>
     (() => {
@@ -263,6 +290,7 @@
       card.querySelector('.featured-excerpt').textContent = post.excerpt;
     })();
   </script>
+  -->
 
 </body>
 </html>
